@@ -1,0 +1,66 @@
+Design Pattern List [NW25-1]
+-----------------------
+
+
+1. Singleton (Highscore & Restaurant)
+
+Description: Singleton is a creational design pattern that lets you ensure that a class has only one instance, while providing a global access point to this instance.
+
+- Class: Highscore.java
+- Class: Restaurant.java
+
+
+2. State (Chef, Waiter, Customer)
+
+Description: State is a behavioral design pattern that lets an object alter its behavior when its internal state changes. It appears as if the object changed its class.
+
+- Package:
+	- Chef Package
+	- Waiter Package
+	- Customer Package
+
+(In each of the package (3 types of user/person), there are many states based on the instruction given)
+
+
+3. Factory / Abstract Factory
+
+Description: Factory Method is a creational design pattern that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created. Abstract Factory is a creational design pattern that lets you produce families of related objects without specifying their concrete classes.
+
+
+- Class: Game.java (Line 424) -> Hire Employee (Using Factory) 
+- Class: Restaurant.java (Line 76) -> Generate  Employee (Using Factory)
+
+
+4. Mediator
+
+Description: Mediator is a behavioral design pattern that lets you reduce chaotic dependencies between objects. The pattern restricts direct communications between the objects and forces them to collaborate only via a mediator object.
+
+- Package: Mediator Package
+- Class: Mediator and Room Class
+
+
+5. Observer
+
+Description: Observer is a behavioral design pattern that lets you define a subscription mechanism to notify multiple objects about any events that happen to the object they’re observing.
+
+- Class : Game.java (Line 210) -> notifyStart (Observer)
+
+
+6. Façade
+
+Description: Facade is a structural design pattern that provides a simplified interface to a library, a framework, or any other complex set of classes.
+
+- Class: 
+	- Game.java
+	- Utillities.java
+(The logic game hidden in the Game.java)
+
+
+Conclusion
+
+- In total there are 6 types of design pattern implemented in the DaResto Project based on what I already create
+- More than that the program application also implements Thread :)
+
+
+~ Thank you...
+
